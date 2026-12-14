@@ -1,0 +1,7 @@
+path: E:\dataset working\occupancy_preprocessed
+train: train/images
+val: valid/images
+test: test/images
+names:
+  0: Empty Seat
+  1: Occupied Seat

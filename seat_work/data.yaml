@@ -1,0 +1,6 @@
+train: '/Users/ridzwansyah/Documents/Assignment Group/seat_work/train.txt'
+val: '/Users/ridzwansyah/Documents/Assignment Group/seat_work/valid.txt'
+test: '/Users/ridzwansyah/Documents/Assignment Group/seat_work/test.txt'
+names:
+  0: Empty Seat
+  1: Occupied Seat
